@@ -1,1 +1,13 @@
-Welcome to the Tojinovel wiki!
+## とじのべる Wiki
+
+**ダウンロード**  
+[ダウンロードはこちら](https://github.com/mizu-awa/Tojinovel/tags)
+
+**Wiki**
+- [はじめに・使用方法](01-introduction)
+- [とじのべるの基本概念](02-basic-concepts)
+- [ゲーム画面構成](03-game-ui)
+- [エディタ画面構成](04-editor-ui)
+- [イベントコマンドリファレンス](05-event-reference)
+- [データ仕様書](06-data-structure)
+- [トラブルシューティング](07-troubleshooting)
